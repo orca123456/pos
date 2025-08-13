@@ -1,0 +1,14 @@
+YardHandiCraft Flower Shop
+Date: 8/13/2025 6:58:07 PM
+-----------------------------
+Item	Qty	Total
+Rose	2	₱100
+Tulip	2	₱80
+Daisy	2	₱60
+Orchid	2	₱160
+-----------------------------
+Subtotal:		₱400
+Amount Paid:		₱1000
+Change:		₱600
+-----------------------------
+Thank you for shopping at YardHandiCraft!
